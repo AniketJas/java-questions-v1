@@ -1,0 +1,19 @@
+import java.util.*;
+
+public class Average {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+
+        printAvg(a, b, c);
+        sc.close();
+    }
+
+    public static void printAvg(int a, int b, int c) {
+        float avg = ((float) a + b + c) / 3;
+        System.out.println("Average:" + avg);
+    }
+}
